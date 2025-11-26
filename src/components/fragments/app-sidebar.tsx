@@ -61,11 +61,11 @@ export default function App() {
 
 // --- Original Navigation Data ---
 const mainNavItems = [
-	{ title: 'Kardia Sentra', url: '/dashboard', icon: LayoutDashboard },
+	{ title: 'Dashboard', url: '/dashboard', icon: LayoutDashboard },
 	{ title: 'Lakukan Analisis', url: '/dashboard/analysis', icon: Sparkles },
 	{ title: 'Langkah Sehat', url: '/dashboard/program', icon: HeartPulse },
-	{ title: 'Analis Cerdas', url: '/dashboard/ai-chat', icon: Brain },
-	{ title: 'Jurnal Progres', url: '/dashboard/history', icon: HistoryIcon },
+	{ title: 'AI Chat', url: '/dashboard/ai-chat', icon: Brain },
+	{ title: 'Riwayat', url: '/dashboard/history', icon: HistoryIcon },
 ];
 
 const bottomNavItems = [
