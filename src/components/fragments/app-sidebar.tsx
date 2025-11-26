@@ -62,9 +62,9 @@ export default function App() {
 // --- Original Navigation Data ---
 const mainNavItems = [
 	{ title: 'Dashboard', url: '/dashboard', icon: LayoutDashboard },
-	{ title: 'Lakukan Analisis', url: '/dashboard/analysis', icon: Sparkles },
+	{ title: 'Analisis Baru', url: '/dashboard/analysis', icon: Sparkles },
 	{ title: 'Langkah Sehat', url: '/dashboard/program', icon: HeartPulse },
-	{ title: 'AI Chat', url: '/dashboard/ai-chat', icon: Brain },
+	{ title: 'Chat AI', url: '/dashboard/ai-chat', icon: Brain },
 	{ title: 'Riwayat', url: '/dashboard/history', icon: HistoryIcon },
 ];
 
